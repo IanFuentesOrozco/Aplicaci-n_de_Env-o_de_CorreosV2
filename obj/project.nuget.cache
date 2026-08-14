@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "/fqy68OVts0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\DELL\\source\\repos\\Aplicación de Envío de CorreosV2\\Aplicación de Envío de CorreosV2.vbproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\DELL\\.nuget\\packages\\bouncycastle.cryptography\\2.6.2\\bouncycastle.cryptography.2.6.2.nupkg.sha512",
+    "C:\\Users\\DELL\\.nuget\\packages\\mailkit\\4.17.0\\mailkit.4.17.0.nupkg.sha512",
+    "C:\\Users\\DELL\\.nuget\\packages\\mimekit\\4.17.0\\mimekit.4.17.0.nupkg.sha512"
+  ],
+  "logs": []
+}

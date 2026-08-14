@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Aplicación de Envío de CorreosV2": {
+      "commandName": "Project",
+      "hotReloadEnabled": false
+    }
+  }
+}

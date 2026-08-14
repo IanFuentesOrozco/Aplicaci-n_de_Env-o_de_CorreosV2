@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\source\\repos\\Aplicaci\u00F3n de Env\u00EDo de CorreosV2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84150EFA-AA4A-31FD-03BE-214DA61F5CAF}|Aplicaci\u00F3n de Env\u00EDo de CorreosV2.vbproj|c:\\users\\dell\\source\\repos\\aplicaci\u00F3n de env\u00EDo de correosv2\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{84150EFA-AA4A-31FD-03BE-214DA61F5CAF}|Aplicaci\u00F3n de Env\u00EDo de CorreosV2.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84150EFA-AA4A-31FD-03BE-214DA61F5CAF}|Aplicaci\u00F3n de Env\u00EDo de CorreosV2.vbproj|c:\\users\\dell\\source\\repos\\aplicaci\u00F3n de env\u00EDo de correosv2\\my project\\application.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{84150EFA-AA4A-31FD-03BE-214DA61F5CAF}|Aplicaci\u00F3n de Env\u00EDo de CorreosV2.vbproj|solutionrelative:my project\\application.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84150EFA-AA4A-31FD-03BE-214DA61F5CAF}|Aplicaci\u00F3n de Env\u00EDo de CorreosV2.vbproj|c:\\users\\dell\\source\\repos\\aplicaci\u00F3n de env\u00EDo de correosv2\\form1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{84150EFA-AA4A-31FD-03BE-214DA61F5CAF}|Aplicaci\u00F3n de Env\u00EDo de CorreosV2.vbproj|solutionrelative:form1.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84150EFA-AA4A-31FD-03BE-214DA61F5CAF}|Aplicaci\u00F3n de Env\u00EDo de CorreosV2.vbproj|c:\\users\\dell\\source\\repos\\aplicaci\u00F3n de env\u00EDo de correosv2\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{84150EFA-AA4A-31FD-03BE-214DA61F5CAF}|Aplicaci\u00F3n de Env\u00EDo de CorreosV2.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Aplicaci\u00F3n de Env\u00EDo de CorreosV2\\Form1.vb",
+              "RelativeDocumentMoniker": "Form1.vb",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Aplicaci\u00F3n de Env\u00EDo de CorreosV2\\Form1.vb",
+              "RelativeToolTip": "Form1.vb",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAowIAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-08-14T16:32:21.45Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Application.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Aplicaci\u00F3n de Env\u00EDo de CorreosV2\\My Project\\Application.Designer.vb",
+              "RelativeDocumentMoniker": "My Project\\Application.Designer.vb",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Aplicaci\u00F3n de Env\u00EDo de CorreosV2\\My Project\\Application.Designer.vb",
+              "RelativeToolTip": "My Project\\Application.Designer.vb",
+              "ViewState": "AgIAABMAAAAAAAAAAAAhwB4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-08-14T19:16:07.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Aplicaci\u00F3n de Env\u00EDo de CorreosV2\\Form1.vb",
+              "RelativeDocumentMoniker": "Form1.vb",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Aplicaci\u00F3n de Env\u00EDo de CorreosV2\\Form1.vb [Design]",
+              "RelativeToolTip": "Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-08-14T18:42:03.509Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.vb",
+              "DocumentMoniker": "C:\\Users\\DELL\\source\\repos\\Aplicaci\u00F3n de Env\u00EDo de CorreosV2\\Form1.Designer.vb",
+              "RelativeDocumentMoniker": "Form1.Designer.vb",
+              "ToolTip": "C:\\Users\\DELL\\source\\repos\\Aplicaci\u00F3n de Env\u00EDo de CorreosV2\\Form1.Designer.vb",
+              "RelativeToolTip": "Form1.Designer.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-08-14T18:20:06.423Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
